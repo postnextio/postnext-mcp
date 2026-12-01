@@ -259,7 +259,7 @@ UI affordances:
 | Annotation | What it means |
 |---|---|
 | `readOnlyHint: true` | Pure reader; never mutates state |
-| `destructiveHint: true` | Can delete or overwrite data: `delete_draft`, `update_post_draft` and `update_brand_profile` |
+| `destructiveHint: true` | Can delete or overwrite data: `cancel_scheduled_post`, `delete_draft`, `update_post_draft` and `update_brand_profile` |
 | `idempotentHint: true` | Same args twice = same result |
 | `openWorldHint: true` | Reaches outside PostNext or changes something public: `connect_channel`, `schedule_post`, `update_post_draft` and `import_chat_file` |
 
